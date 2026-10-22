@@ -22,3 +22,6 @@ DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,cursorvm.com
 DOMAIN,accounts.spacex.ai
 DOMAIN,auth.grokusercontent.com
+
+# Grok Bot attachment uploads (verified 2026-10-22)
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com

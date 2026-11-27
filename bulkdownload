@@ -1,0 +1,26 @@
+# NAME: BulkDownload
+# AUTHOR: eden
+# HuggingFace / Docker / Ollama / PikPak bulk download domains
+
+# HuggingFace
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+
+# Docker & Container Registries
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,registry.k8s.io
+
+# Ollama
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN,dd20bb891979d25aebc8bec07b2b3bbc.r2.cloudflarestorage.com
+
+# PikPak
+DOMAIN-SUFFIX,mypikpak.com
+DOMAIN-SUFFIX,mypikpak.net
+DOMAIN-SUFFIX,pikpakdrive.com

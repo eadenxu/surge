@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,lscr.io
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,quay.io
 DOMAIN-SUFFIX,registry.k8s.io

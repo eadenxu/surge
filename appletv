@@ -1,0 +1,9 @@
+# NAME: AppleTV (Clean)
+# Scope: Apple TV+ dedicated domains only
+# Excludes shared *.itunes.apple.com endpoints (play-edge / np-edge / hls / hls-amt)
+# so Apple Music, Podcasts, and App Store remain cleanly on DIRECT.
+# Policy is assigned by the local Surge profile (美国节点).
+
+DOMAIN-SUFFIX,tv.apple.com
+DOMAIN,uts-api.itunes.apple.com
+DOMAIN,tv.applemusic.com

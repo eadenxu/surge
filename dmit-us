@@ -30,3 +30,4 @@ DOMAIN-SUFFIX,labs.google
 # 1Password (US-East origin, pin single stable US exit)
 DOMAIN-SUFFIX,1password.com
 DOMAIN-SUFFIX,1passwordusercontent.com
+DOMAIN-SUFFIX,1passwordservices.com

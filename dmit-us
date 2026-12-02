@@ -1,23 +1,32 @@
 # NAME: DMIT US
-# Scope: Grok / Cursor
-# Upstream snapshot: 2026-10-13
-# https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cursor.list
-# https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xai.list
-# Policy is assigned by the local Surge profile.
+# Scope: Grok / Cursor / ZenMux / Gemini Extra / 1Password
+# Policy is assigned by the local Surge profile ("DMIT 美国 REALITY").
 
 # Cursor
 DOMAIN-SUFFIX,cursor-cdn.com
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
 
-# Grok
+# Grok / xAI
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.x.com
-
-# Additional endpoints
-DOMAIN-SUFFIX,cursorvm.com
 DOMAIN,accounts.spacex.ai
 DOMAIN,auth.grokusercontent.com
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
+
+# ZenMux
+DOMAIN,zenmux.ai
+
+# Gemini Extra (AI Studio / NotebookLM / Google Labs)
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,labs.google
+
+# 1Password (US-East origin, pin single stable US exit)
+DOMAIN-SUFFIX,1password.com
+DOMAIN-SUFFIX,1passwordusercontent.com

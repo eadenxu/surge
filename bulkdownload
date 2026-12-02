@@ -1,6 +1,7 @@
 # NAME: BulkDownload
 # AUTHOR: eden
-# HuggingFace / Docker / Ollama / PikPak bulk download domains
+# HuggingFace / Docker / Ollama bulk download domains
+# Note: PikPak moved to dedicated `pikpak` ruleset ("RackNerd 洛杉矶 Hysteria2").
 
 # HuggingFace
 DOMAIN-SUFFIX,huggingface.co
@@ -19,12 +20,3 @@ DOMAIN-SUFFIX,registry.k8s.io
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,ollama.ai
 DOMAIN,dd20bb891979d25aebc8bec07b2b3bbc.r2.cloudflarestorage.com
-
-# PikPak
-DOMAIN-SUFFIX,mypikpak.com
-DOMAIN-SUFFIX,mypikpak.net
-DOMAIN-SUFFIX,pikpakdrive.com
-DOMAIN-SUFFIX,pikpak.io
-DOMAIN-SUFFIX,pikpak.site
-DOMAIN-SUFFIX,pikpak.me
-DOMAIN-SUFFIX,pikpak.ai

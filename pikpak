@@ -1,0 +1,11 @@
+# NAME: PikPak
+# Scope: PikPak download & sync domains
+# Policy is assigned by the local Surge profile ("RackNerd 洛杉矶 Hysteria2").
+
+DOMAIN-SUFFIX,mypikpak.com
+DOMAIN-SUFFIX,mypikpak.net
+DOMAIN-SUFFIX,pikpakdrive.com
+DOMAIN-SUFFIX,pikpak.io
+DOMAIN-SUFFIX,pikpak.site
+DOMAIN-SUFFIX,pikpak.me
+DOMAIN-SUFFIX,pikpak.ai

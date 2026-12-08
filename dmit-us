@@ -33,3 +33,8 @@ DOMAIN-SUFFIX,1passwordusercontent.com
 DOMAIN-SUFFIX,1passwordservices.com
 DOMAIN,aicode.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
+
+# Mira (MIRASIM)
+DOMAIN-SUFFIX,mirasim.ai
+DOMAIN-SUFFIX,mira.pro
+DOMAIN-SUFFIX,mirasim.com

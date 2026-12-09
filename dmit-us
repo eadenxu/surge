@@ -38,3 +38,9 @@ DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,mirasim.ai
 DOMAIN-SUFFIX,mira.pro
 DOMAIN-SUFFIX,mirasim.com
+
+# Google Auth / Antigravity API (prevent HK split-exit)
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,www.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
